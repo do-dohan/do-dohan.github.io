@@ -626,3 +626,10 @@ figcaption b{white-space:nowrap;font-size:.8rem;font-weight:540}
 .read14 strong{font:500 2rem/1.25 var(--mono);letter-spacing:-.05em;display:block;margin-bottom:.65rem}
 .play14{cursor:pointer;color:var(--ink);background:none;border:0;padding:.45rem 0;font-weight:600}
 @media(max-width:600px){.linepair{gap:6px}.linepair span{top:.28rem;left:.28rem;font-size:.65rem}.read14{min-height:11rem}}
+
+.field16{align-self:center}
+.field16 .linepair{gap:clamp(5px,.66vw,10px)}
+.split16{display:grid;grid-template-columns:1.2fr 1.2fr 1fr;gap:.4rem;margin:2rem 0 0;border-top:1px solid var(--rule);padding-top:1rem}
+.split16 dt{font-size:.86rem;color:var(--muted)}
+.split16 dd{margin:.38rem 0 0;font:500 clamp(1.35rem,2.35vw,2.05rem)/1.2 var(--mono);letter-spacing:-.05em}
+@media(max-width:760px){.field16{margin-top:1.6rem}.split16{margin:1rem 0 1.5rem;padding:.85rem 0;border-bottom:1px solid var(--rule)}}
