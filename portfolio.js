@@ -1,5 +1,24 @@
 'use strict';
 function startPage() {
+ const play=document.querySelector('.play14');
+ if(play){
+   const buttons=[...document.querySelectorAll('.stages14 button')],cards=[...document.querySelectorAll('.read14>div')];
+   let stage=0,timer;
+   function stop(){clearInterval(timer);timer=null;play.textContent=play.dataset.run}
+   function show(n){
+     stage=n;
+     buttons.forEach((b,i)=>{b.setAttribute('aria-pressed',String(i===n));cards[i].hidden=i!==n});
+     if(n===buttons.length-1)stop();
+   }
+   buttons.forEach((b,i)=>b.onclick=()=>{stop();show(i)});
+   play.onclick=()=>{
+     if(timer){stop();return}
+     if(stage===buttons.length-1)show(0);
+     play.textContent=play.dataset.stop;
+     timer=setInterval(()=>play.isConnected?show(stage+1):stop(),4500);
+   };
+ }
+
  const views=document.querySelectorAll('#studio [data-view]');
  views.forEach(btn=>btn.onclick=()=>{
    if(btn.getAttribute('aria-pressed')==='true')return;

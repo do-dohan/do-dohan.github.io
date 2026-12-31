@@ -613,3 +613,16 @@ figcaption b{white-space:nowrap;font-size:.8rem;font-weight:540}
 [data-panel=touch] .read8{min-height:5.5rem}
 @media(max-width:965px){.studio10 .media-row{display:block}.studio10 figure{margin-top:1.3rem}}
 @media(max-width:540px){.modes10 [role=group]{width:100%}.modes10 button{flex:1;padding:.7rem .1rem}.studio10 .media-row{padding-top:1rem}[data-panel=touch] .frames8 span{font-size:.65rem;letter-spacing:0}[data-panel=touch] .frames8 button{font-size:.78rem}}
+
+.grass img{display:block;width:100%;height:auto;border-radius:3px}
+.linepair{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.linepair>div{position:relative}
+.linepair span{position:absolute;top:.65rem;left:.65rem;font:600 .78rem/1.4 var(--mono);padding:.3em .6em;border-radius:2px;background:#151b20e8;color:white}
+.offset14{width:min(100%,760px);justify-self:center}
+.stages14{display:grid;grid-template-columns:repeat(4,1fr);margin-top:1.45rem}
+.stages14 button{background:none;border:none;border-bottom:2px solid var(--rule);padding:.75rem 0;font-size:clamp(.78rem,1.08vw,.93rem);cursor:pointer;color:var(--muted)}
+.stages14 button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--accent)}
+.read14{min-height:12rem;padding-block:1.25rem .75rem}
+.read14 strong{font:500 2rem/1.25 var(--mono);letter-spacing:-.05em;display:block;margin-bottom:.65rem}
+.play14{cursor:pointer;color:var(--ink);background:none;border:0;padding:.45rem 0;font-weight:600}
+@media(max-width:600px){.linepair{gap:6px}.linepair span{top:.28rem;left:.28rem;font-size:.65rem}.read14{min-height:11rem}}

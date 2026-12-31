@@ -55,7 +55,7 @@
 <p>데이터 글러브의 전자부를 설계하고 Studio에서 3D 손 자세와 촉각 신호를 재생하는 기능을 개발했습니다. 신호가 끊기면 손 자세를 잘못 표시하지 않도록 했습니다.</p><svg class="arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="entry" href="#ko/hand2fly"><span class="dates">2026.01 – 10</span>
 <div>
 <h3>Hand2Fly</h3><span>팀장 · 비행 제어 로직 설계 및 시스템 통합</span></div>
-<p>손동작을 비행 명령으로 바꾸는 제어 로직을 구현하고 웨어러블 센서와 ROS 2, PX4를 연동해 실기체 비행까지 시험했습니다. 지상 관측 시스템에서는 열화상 모델을 파인튜닝하고 RGB 카메라와 열화상 카메라의 검출 결과를 합쳤습니다.</p><svg class="arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="entry" href="#ko/asec-vision"><span class="dates">2026.05 – 07</span>
+<p>손동작을 비행 명령으로 바꾸는 제어 로직을 구현하고 웨어러블 센서와 ROS 2, PX4를 연동해 실기체 비행까지 시험했습니다. 통합 지상 관제 화면을 직접 개발하고, 열화상 모델을 파인튜닝해 RGB 카메라와 열화상 카메라의 사람 검출 결과를 합쳤습니다.</p><svg class="arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="entry" href="#ko/asec-vision"><span class="dates">2026.05 – 07</span>
 <div>
 <h3>ASEC BRAVO</h3><span>비전팀 · 영상 인식 및 정렬</span></div>
 <p>드론 하향 카메라 영상에서 바닥의 선을 찾고, ArUco 마커를 기준으로 드론이 중심에서 벗어난 거리를 추정했습니다.</p><svg class="arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></div></section>
@@ -73,21 +73,9 @@
 <div class="cover"><img class="" loading="lazy"  decoding="async" width="1800" height="1350" alt="지상에 놓인 X500 드론" src="airframe.webp"></div>
 <div class="pname"><span class="num">02</span>
 <h3>Hand2Fly</h3><svg class="arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
-<p>위팔과 손에 착용한 장치로 X500을 조종했습니다. 지상에서는 RGB와 열화상 카메라로 사람을 탐지했습니다.</p>
+<p>팔과 손에 착용한 장치로 X500을 조종했습니다. 비행 제어 로직과 통합 관제 화면을 직접 개발했습니다.</p>
 <div class="status">개발 완료 · 2026.10</div></a><a class="project" href="#ko/asec-vision">
-<div class="cover"><svg class="geom" viewBox="0 0 640 420" role="img" aria-label="화면 중심 P와 추정선 위에서 가장 가까운 점 F. 두 점 사이의 주황색 선분은 선과 중심 사이의 최단 거리입니다." xmlns="http://www.w3.org/2000/svg">
- <defs><pattern id="grid" width="35" height="35" x="5" y="0" patternUnits="userSpaceOnUse"><path d="M0 35V0H35" stroke="#fff" opacity=".19" fill="none"/></pattern></defs>
- <path fill="#25282b" d="M0 0h640v420H0z"/><path fill="url(#grid)" d="M0 0h640v420H0z"/>
- <g stroke="#9ca09d" stroke-width="1.8" stroke-dasharray="6 6"><path d="M320 0v420M0 210h640"/></g>
- <g fill="none" stroke="#868b8e" stroke-width="1.5"><path d="M32 64V32h32M576 32h32v32M608 356v32h-32M64 388H32v-32"/></g>
- <g data-turn transform="rotate(25 320 210)"><g data-rail transform="translate(115 0)">
- <path stroke="#7c8584" stroke-opacity=".45" stroke-width="46" d="M320 -210V620"/><path stroke="#f3f3e9" stroke-width="4" d="M320 -210V620"/>
- <path fill="none" stroke="#f8f8f2" stroke-width="2" d="M301 210v-19h19" data-square/>
- <circle fill="#ff713b" stroke="#1f2326" stroke-width="3" cx="320" cy="210" r="9"/>
- </g><path data-gap d="M320 210H435" stroke="#ff713b" stroke-width="4"/></g>
- <path data-angle d="M320 141 A69 69 0 0 1 349.16 147.46" fill="none" stroke="#ff8450" stroke-width="3"/>
- <circle cx="320" cy="210" r="12" fill="#25282b" stroke="#fff" stroke-width="2"/><circle cx="320" cy="210" r="4" fill="#fff"/>
- <g font-family="Consolas,monospace" font-size="23" font-weight="bold"><text fill="white" x="288" y="237">P</text><text data-projection x="439" y="286" fill="#ff976b">F</text><text data-theta x="335" y="132" fill="#ff976b">θ</text></g></svg></div>
+<div class="cover"><img src="asec-turf.webp" loading="lazy" width="640" height="480" alt="Gazebo 잔디 코스의 흰색 교차선"></div>
 <div class="pname"><span class="num">03</span>
 <h3>ASEC Vision</h3><svg class="arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
 <p>바닥의 선을 찾는 것부터 착륙 마커에 맞추기까지, 화면 속 거리를 드론이 쓸 수 있는 정보로 바꿨습니다.</p>
@@ -351,9 +339,9 @@
 <div class="mono kicker"><span class="spark"></span> 02 &nbsp;/&nbsp; 03 &nbsp; Human–Robot Interaction</div>
  
 <h1>Hand2Fly</h1>
-<p class="intro">손목의 기울기와 손가락의 굽힘으로 X500 드론의 자세와 상승·하강 속도를 조절했습니다. 팀장으로서 비행 제어 로직을 직접 설계하고 구현했으며, 웨어러블 장치와 비행 제어기, 지상 관측 시스템의 통합을 총괄했습니다.</p>
+<p class="intro">손목의 기울기와 손가락의 굽힘으로 X500 드론의 자세와 상승·하강 속도를 조절했습니다. 팀장으로서 비행 제어 로직과 통합 지상 관제 화면을 직접 개발하고, 웨어러블 장치부터 PX4 비행 제어기까지 연결해 실기체 비행을 시험했습니다.</p>
  <dl class="facts">
-<div><dt>내 역할</dt><dd>팀장 · 시스템 설계 및 통합, 비행 제어 로직 구현, 열화상 모델 파인튜닝과 RGB·열화상 융합</dd></div>
+<div><dt>내 역할</dt><dd>팀장 · 시스템 설계 및 통합, 비행 제어 및 관제 화면 개발, 열화상 모델 파인튜닝과 RGB·열화상 융합</dd></div>
 <div><dt>검증 범위</dt><dd>웨어러블 조종 실기체 비행 · PX4 모의 비행 · RGB·열화상 동시 수신 및 융합</dd></div>
 <div><dt>개발 기록</dt><dd>2026.01 – 10 · 개발 완료</dd></div></dl></div>
 <figure>
@@ -374,23 +362,29 @@
 <p>손목과 위팔에 관성 센서(IMU)를 하나씩 달았습니다. 두 센서의 상대 자세로 드론이 좌우로 기우는 롤과 앞뒤로 기우는 피치를 제어했습니다. 손가락 굽힘 센서의 값은 상승·하강 속도 명령으로 변환했습니다.</p>
 <p>센서 드라이버를 작성하고 통신 패킷과 오류 검사 방식을 설계했습니다. ROS 2에서 센서값을 읽어 비행 명령을 계산하고, PX4의 외부 제어 모드(Offboard)로 전달하도록 연결했습니다.</p>
 <p>명령을 계산하는 로직과 전송을 허용하는 로직은 분리했습니다. PX4 모의 비행에서는 빠른 손동작 뒤에 명령 전송이 중단된 상태에서 조종자가 버튼을 다시 눌러 제어를 되찾는 과정을 확인했습니다.</p></div></section>
+<section class="chapter" id="gcs">
+<div><div class="mono">03 &nbsp;/&nbsp; Ground station</div>
+<h2>센서 보정부터 비행 관제까지</h2><div class="prose"><p>웨어러블 센서를 보정하고 기체 상태를 확인할 수 있는 통합 지상 관제 화면을 직접 설계하고 개발했습니다. 상단에는 동작 안내와 보정 진행률을, 하단에는 기체 카메라 영상과 지도, 비행 정보를 배치했습니다.</p><p>영상은 비행 전 보정 과정입니다. 화면 안내에 따라 오른팔을 안팎으로 돌린 뒤 손가락을 최대한 펴고 굽힙니다. MOVE는 자세를 바꾸라는 뜻이고, HOLD는 센서값을 읽는 동안 자세를 유지하라는 뜻입니다.</p></div></div>
+<figure class="movie" style="align-self:center">
+<video id="gcs-film" style="aspect-ratio:712/354" controls muted playsinline preload="metadata" width="712" height="354" poster="hand2fly-gcs.webp" aria-label="Hand2Fly 통합 관제 화면 녹화 · 지도 가림" src="hand2fly-gcs.mp4"></video>
+<figcaption><span class="fig">04</span><span>Hand2Fly 통합 관제 화면 녹화 · 지도 가림</span><b>14초 · 무음</b></figcaption></figure></section>
 <section class="chapter" id="vision">
 <div>
-<div class="mono">03 &nbsp;/&nbsp; Vision</div>
+<div class="mono">04 &nbsp;/&nbsp; Vision</div>
 <h2>RGB와 열화상으로 사람 찾기</h2></div>
 <div class="prose">
 <p>사람을 찾기 위해 열화상 영상으로 YOLO 모델을 파인튜닝했습니다. RGB 카메라와 열화상 카메라의 영상에서 각각 사람을 검출한 뒤, 지상 컴퓨터에서 두 검출 결과를 합쳤습니다.</p>
 <p>사람이 이동할 때는 두 카메라의 촬영 시각이 어긋나면 같은 사람의 위치도 달라집니다. 각 검출 결과를 원래 영상 프레임과 대조하고, 촬영 시각을 보정한 뒤 두 프레임의 시간 차이가 75 ms 이내일 때만 짝지었습니다.</p><p>실제 카메라 두 대를 연결해 지상 컴퓨터에서 두 검출 결과가 융합 단계까지 전달되는 것을 확인했습니다. 사람의 위치는 지상 관측에만 쓰고, 비행 명령은 웨어러블에서 받도록 설계했습니다.</p></div></section>
 <section class="chapter" id="hardware">
 <div>
-<div class="mono">04 &nbsp;/&nbsp; Hardware</div>
+<div class="mono">05 &nbsp;/&nbsp; Hardware</div>
 <h2>센서 통신과 영상 수신 시험</h2></div>
 <div class="prose">
 <p>웨어러블 장치에서 620초 동안 수신한 <strong>61,993개 패킷</strong>이 모두 CRC 검사를 통과했습니다. 이 검사는 도착한 패킷의 손상 여부만 확인합니다.</p>
 <p>두 카메라를 동시에 켠 2분 시험에서 지상 컴퓨터는 초당 RGB 영상 9.93프레임, 열화상 영상 9.15프레임을 받았습니다.</p></div></section>
 <section class="chapter" id="flight">
 <div>
-<div class="mono">05 &nbsp;/&nbsp; PX4 SITL</div>
+<div class="mono">06 &nbsp;/&nbsp; PX4 SITL</div>
 <h2>속도와 고도의 오차를 따로 본 이유</h2></div>
 <div class="prose">
 <p>손가락을 굽히는 입력을 급하게 반전했을 때와 완만한 S자 곡선으로 바꿨을 때를 비교했습니다. S자 입력에서 최대 수직속도 오차는 줄었지만, 속도를 적분해 구한 기준 고도와의 최대 차이는 조금 커졌습니다.</p>
@@ -432,12 +426,29 @@
 <div class="mono kicker"><span class="spark"></span> 03 &nbsp;/&nbsp; 03 &nbsp; Computer Vision</div>
  
 <h1>ASEC Vision</h1>
-<p class="intro">드론의 하향 카메라로 바닥 선을 따라가고, 착륙 마커의 중심에 맞추는 방법을 다뤘습니다. 영상 속 선을 드론이 쓸 수 있는 거리와 방향 정보로 바꾸는 일이 핵심이었습니다.</p>
+<p class="intro">Gazebo에 대회장 잔디와 흰 선을 재현했습니다. 드론이 선을 따라갈 때는 하향 카메라 영상에서 옆으로 벗어난 거리와 방향을 계산했고, 착륙할 때는 ArUco 마커의 네 모서리로 기체의 위치를 추정했습니다.</p>
  <dl class="facts">
 <div><dt>내 역할</dt><dd>ASEC BRAVO 비전팀 · 라인 인식, ArUco 마커 위치 추정, 중심 정렬</dd></div>
 <div><dt>검증 범위</dt><dd>ROS 2 구현 · Gazebo 영상과 운동학 모형 시험</dd></div>
 <div><dt>개발 기록</dt><dd>2026.05 – 07 · 팀 프로젝트</dd></div></dl></div>
-<figure class="instrument" data-instrument><svg class="geom" viewBox="0 0 640 420" role="img" aria-label="화면 중심 P와 추정선 위에서 가장 가까운 점 F. 두 점 사이의 주황색 선분은 선과 중심 사이의 최단 거리입니다." xmlns="http://www.w3.org/2000/svg">
+<figure class="grass"><img width="640" height="480" src="asec-turf.webp" fetchpriority="high" alt="Gazebo 하향 카메라가 고도 2 m에서 본 잔디 코스의 교차점"><figcaption><span class="fig">03</span><span>Gazebo 하향 카메라가 고도 2 m에서 본 잔디 코스의 교차점</span></figcaption></figure></div>
+ 
+<section class="chapter">
+<div>
+<div class="mono">01 &nbsp;/&nbsp; Perception</div>
+<h2>바닥이 어두워지면<br>왜 선을 놓칠까?</h2></div>
+<div class="prose">
+<p>처음에는 색상과 밝기 범위로 흰 선 후보를 골랐습니다. 조명이 어두워지자 흰 선도 기준보다 어두워졌습니다. 밝기 기준을 다시 맞춰도 가장 어두운 모의 환경에서는 직선을 놓쳤습니다.</p>
+<p>팀이 같은 Gazebo 영상을 재생해 비교했을 때, U‑Net은 그 장면에서 선을 찾았습니다. 저는 U‑Net으로 선에 해당하는 픽셀을 찾고, 기하 계산으로 중심선과 교차점의 방향을 구했습니다. 실제 카메라에서도 같은 결과가 나오는지는 별도로 확인해야 합니다.</p></div>
+<figure class="full grass"><div class="linepair"><div><img width="640" height="480" loading="lazy" alt="Gazebo 카메라 입력" src="asec-crossing.webp"><span>Gazebo 카메라 입력</span></div><div><img width="640" height="480" loading="lazy" alt="U-Net이 찾은 선" src="asec-mask.webp"><span>U-Net이 찾은 선</span></div></div>
+<figcaption><span class="fig">04</span><span>교차점 영상과 같은 프레임의 분할 결과입니다. 흰 부분이 모델이 선으로 판단한 영역입니다.</span></figcaption></figure></section>
+<section class="chapter">
+<div>
+<div class="mono">02 &nbsp;/&nbsp; Geometry</div>
+<h2>선을 찾은 다음 필요한<br>두 가지 정보</h2></div>
+<div class="prose">
+<p>화면 중심 가까이에 있는 픽셀에 더 큰 가중치를 주고 대표선을 구했습니다. 화면 중심에서 이 선까지의 최단 거리가 옆으로 벗어난 정도이고, 화면의 세로축과 선이 이루는 각도가 방향 오차입니다.</p>
+<p>한 프레임에서 선을 놓친 경우와 계속 보이지 않는 경우를 구별했습니다. 선이 없는 동안에는 이전 위치를 계속 따라가는 것이 위험하기 때문입니다.</p><a class="textlink" href="https://github.com/do-dohan/Asec_Mid_Project/blob/2335b0f5527ecdee79017b7022038e354de74aaa/ros_ws/src/mission_pkg/mission_pkg/line_follow.py">초기 ROS 2 라인 추종 코드 <svg class="arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div><div class="full offset14"><figure class="instrument" data-instrument><svg class="geom" viewBox="0 0 640 420" role="img" aria-label="화면 중심 P와 추정선 위에서 가장 가까운 점 F. 두 점 사이의 주황색 선분은 선과 중심 사이의 최단 거리입니다." xmlns="http://www.w3.org/2000/svg">
  <defs><pattern id="grid" width="35" height="35" x="5" y="0" patternUnits="userSpaceOnUse"><path d="M0 35V0H35" stroke="#fff" opacity=".19" fill="none"/></pattern></defs>
  <path fill="#25282b" d="M0 0h640v420H0z"/><path fill="url(#grid)" d="M0 0h640v420H0z"/>
  <g stroke="#9ca09d" stroke-width="1.8" stroke-dasharray="6 6"><path d="M320 0v420M0 210h640"/></g>
@@ -454,22 +465,7 @@
 <div class="controls"><label>선의 위치 <input type="range" min="-155" max="155" value="115" step="5" data-offset><output>115 px</output></label>
  <label>기울기 <input type="range" min="-42" max="42" value="25" step="1" data-tilt><output>25°</output></label>
  <button type="button" data-reset>초기화</button></div>
- <figcaption><span class="fig">03</span><span>설명용 도식입니다. 슬라이더를 움직이면 화면 중심 P에서 추정선까지 가장 가까운 점 F와 기울기 θ가 바뀝니다. 실제 비행 측정값은 아닙니다.</span></figcaption></figure></div>
- 
-<section class="chapter">
-<div>
-<div class="mono">01 &nbsp;/&nbsp; Perception</div>
-<h2>바닥이 어두워지면<br>왜 선을 놓칠까?</h2></div>
-<div class="prose">
-<p>처음에는 색상과 밝기 범위로 흰 선 후보를 골랐습니다. 조명이 어두워지자 흰 선도 기준보다 어두워졌습니다. 밝기 기준을 다시 맞춰도 가장 어두운 모의 환경에서는 직선을 놓쳤습니다.</p>
-<p>팀이 같은 Gazebo 영상을 재생해 비교했을 때, U‑Net은 그 장면에서 선을 찾았습니다. 저는 U‑Net으로 선에 해당하는 픽셀을 찾고, 기하 계산으로 중심선과 교차점의 방향을 구했습니다. 실제 카메라에서도 같은 결과가 나오는지는 별도로 확인해야 합니다.</p></div></section>
-<section class="chapter">
-<div>
-<div class="mono">02 &nbsp;/&nbsp; Geometry</div>
-<h2>선을 찾은 다음 필요한<br>두 가지 정보</h2></div>
-<div class="prose">
-<p>화면 중심 가까이에 있는 픽셀에 더 큰 가중치를 주고 대표선을 구했습니다. 화면 중심에서 이 선까지의 최단 거리가 옆으로 벗어난 정도이고, 화면의 세로축과 선이 이루는 각도가 방향 오차입니다.</p>
-<p>한 프레임에서 선을 놓친 경우와 계속 보이지 않는 경우를 구별했습니다. 선이 없는 동안에는 이전 위치를 계속 따라가는 것이 위험하기 때문입니다.</p><a class="textlink" href="https://github.com/do-dohan/Asec_Mid_Project/blob/2335b0f5527ecdee79017b7022038e354de74aaa/ros_ws/src/mission_pkg/mission_pkg/line_follow.py">초기 ROS 2 라인 추종 코드 <svg class="arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></section>
+ <figcaption><span class="fig">05</span><span>설명용 도식입니다. 슬라이더를 움직이면 화면 중심 P에서 추정선까지 가장 가까운 점 F와 기울기 θ가 바뀝니다. 실제 비행 측정값은 아닙니다.</span></figcaption></figure></div></section>
 <section class="chapter">
 <div>
 <div class="mono">03 &nbsp;/&nbsp; Alignment</div>
@@ -477,12 +473,13 @@
 <div class="prose">
 <p>마커 네 모서리를 찾은 뒤, 카메라를 기준으로 마커가 어디에 있는지 추정하고 기체가 중심에 맞도록 했습니다. 시험 중 마커를 제대로 인식했는데도 거리가 실제 모형보다 길게 나왔습니다.</p>
 <p>시뮬레이터가 그린 마커와 검출기가 가정한 마커의 크기가 달랐습니다. 크기를 맞추자 정면의 정지 장면에서 거리 추정이 개선됐습니다. 이 경험 이후에는 인식 여부와 위치 추정 오차를 따로 봅니다.</p></div></section>
-<section class="chapter">
-<div>
-<div class="mono">04 &nbsp;/&nbsp; Validation</div>
-<h2>한 번의 모의 착륙이<br>보여준 것</h2></div>
-<div class="prose">
-<p>Gazebo 카메라와 운동학 모형을 연결한 한 차례의 시험에서 정렬부터 지면 접촉까지 이어졌습니다. 기체가 기울었을 때의 각도 오차, 반복 성공률, 실제 비행 제어기와 기체에서의 착륙 성능은 더 확인해야 합니다.</p></div></section>
+<section class="chapter" id="landing">
+<div><div class="mono">04 &nbsp;/&nbsp; Validation</div>
+<h2>마커가 사라진 뒤의 착륙</h2>
+<div class="prose"><p>잔디 배치를 무작위로 만든 코스에서 Gazebo 카메라와 기체 운동학 모델을 연결했습니다. 아래는 한 차례의 모의 착륙 기록입니다.</p></div>
+<div class="stages14"><button type="button" aria-pressed="true">접근</button><button type="button" aria-pressed="false">정렬</button><button type="button" aria-pressed="false">하강</button><button type="button" aria-pressed="false">접촉</button></div><div class="read14 prose" aria-live="polite"><div ><strong>28.9 cm</strong><p>시작할 때 기체는 착륙 마커 중심에서 수평으로 약 28.9 cm 벗어나 있었습니다.</p></div><div hidden><strong>약 0.9 cm</strong><p>마커의 네 모서리로 상대 위치를 추정했습니다. 마커를 보며 정렬한 마지막 시점에 카메라로 추정한 수평 오차는 약 0.9 cm였습니다.</p></div><div hidden><strong>18.8 s</strong><p>고도 약 0.62 m에서 마커가 화면을 벗어났습니다. 이후 18.8초 동안 마커 없이 초당 2.5 cm씩 하강했습니다.</p></div><div hidden><strong>0.78 cm</strong><p>Gazebo 접촉 센서가 착륙을 감지했습니다. 평가용으로 기록한 기체 위치와 마커 중심의 수평 거리는 0.78 cm였습니다.</p></div></div>
+<button type="button" class="play14 textlink" data-run="단계별 재생" data-stop="일시 정지">단계별 재생</button></div>
+<figure class="grass" style="align-self:center"><img src="asec-trace.webp" width="940" height="844" loading="lazy" alt="위에서 본 비행 궤적입니다. 오른쪽 아래 파란 점이 출발점, 검은 십자가가 마커 중심, 청록색 ×가 접촉 위치입니다."><figcaption><span class="fig">06</span><span>위에서 본 비행 궤적입니다. 오른쪽 아래 파란 점이 출발점, 검은 십자가가 마커 중심, 청록색 ×가 접촉 위치입니다.</span></figcaption></figure></section>
 <section class="chapter">
 <div>
 <div class="mono">05 &nbsp;/&nbsp; Team award</div>
@@ -537,7 +534,7 @@
 <p>I selected a finger board design and a 3D hand model, then defined how the interface should handle gaps in fingertip readings.</p><svg class="arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="entry" href="#en/hand2fly"><span class="dates">Jan – Oct 2026</span>
 <div>
 <h3>Hand2Fly</h3><span>Team lead · Flight control and systems integration</span></div>
-<p>I implemented the flight control logic, integrated the wearable sensors with ROS 2 and PX4, and tested the system in flight on an X500. For the ground station, I fine-tuned a thermal person detector and fused its results with RGB camera detections.</p><svg class="arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="entry" href="#en/asec-vision"><span class="dates">May – Jul 2026</span>
+<p>I implemented the flight control logic, integrated the wearable sensors with ROS 2 and PX4, and tested the system in flight on an X500. I built the ground station interface, fine-tuned a thermal person detector and fused its results with RGB camera detections.</p><svg class="arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></a><a class="entry" href="#en/asec-vision"><span class="dates">May – Jul 2026</span>
 <div>
 <h3>ASEC BRAVO</h3><span>Vision team · Perception and alignment</span></div>
 <p>I detected floor lines in a downward camera view and used an ArUco marker to estimate the aircraft’s offset from the landing target.</p><svg class="arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></div></section>
@@ -555,21 +552,9 @@
 <div class="cover"><img class="" loading="lazy"  decoding="async" width="1800" height="1350" alt="X500 drone on the ground" src="airframe.webp"></div>
 <div class="pname"><span class="num">02</span>
 <h3>Hand2Fly</h3><svg class="arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
-<p>We flew an X500 with a wearable controller. A separate ground station combined RGB and thermal detections to locate people.</p>
+<p>We flew an X500 with a wearable controller. I built the flight control logic and ground station interface.</p>
 <div class="status">Development complete · Oct 2026</div></a><a class="project" href="#en/asec-vision">
-<div class="cover"><svg class="geom" viewBox="0 0 640 420" role="img" aria-label="P marks the image center and F its closest point on the fitted line. The orange segment represents cross-track error." xmlns="http://www.w3.org/2000/svg">
- <defs><pattern id="grid" width="35" height="35" x="5" y="0" patternUnits="userSpaceOnUse"><path d="M0 35V0H35" stroke="#fff" opacity=".19" fill="none"/></pattern></defs>
- <path fill="#25282b" d="M0 0h640v420H0z"/><path fill="url(#grid)" d="M0 0h640v420H0z"/>
- <g stroke="#9ca09d" stroke-width="1.8" stroke-dasharray="6 6"><path d="M320 0v420M0 210h640"/></g>
- <g fill="none" stroke="#868b8e" stroke-width="1.5"><path d="M32 64V32h32M576 32h32v32M608 356v32h-32M64 388H32v-32"/></g>
- <g data-turn transform="rotate(25 320 210)"><g data-rail transform="translate(115 0)">
- <path stroke="#7c8584" stroke-opacity=".45" stroke-width="46" d="M320 -210V620"/><path stroke="#f3f3e9" stroke-width="4" d="M320 -210V620"/>
- <path fill="none" stroke="#f8f8f2" stroke-width="2" d="M301 210v-19h19" data-square/>
- <circle fill="#ff713b" stroke="#1f2326" stroke-width="3" cx="320" cy="210" r="9"/>
- </g><path data-gap d="M320 210H435" stroke="#ff713b" stroke-width="4"/></g>
- <path data-angle d="M320 141 A69 69 0 0 1 349.16 147.46" fill="none" stroke="#ff8450" stroke-width="3"/>
- <circle cx="320" cy="210" r="12" fill="#25282b" stroke="#fff" stroke-width="2"/><circle cx="320" cy="210" r="4" fill="#fff"/>
- <g font-family="Consolas,monospace" font-size="23" font-weight="bold"><text fill="white" x="288" y="237">P</text><text data-projection x="439" y="286" fill="#ff976b">F</text><text data-theta x="335" y="132" fill="#ff976b">θ</text></g></svg></div>
+<div class="cover"><img src="asec-turf.webp" loading="lazy" width="640" height="480" alt="White intersection on grass in Gazebo"></div>
 <div class="pname"><span class="num">03</span>
 <h3>ASEC Vision</h3><svg class="arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></div>
 <p>I converted image measurements into line offsets and heading errors, then used a landing marker for alignment.</p>
@@ -833,9 +818,9 @@
 <div class="mono kicker"><span class="spark"></span> 02 &nbsp;/&nbsp; 03 &nbsp; Human–Robot Interaction</div>
  
 <h1>Hand2Fly</h1>
-<p class="intro">We flew an X500 using wrist tilt to control attitude and finger flexion to set the rate of climb or descent. As team lead, I designed and implemented the flight command logic and led integration of the wearable, the flight controller and the ground station.</p>
+<p class="intro">We flew an X500 using wrist tilt to control attitude and finger flexion to set the rate of climb or descent. As team lead, I built the flight control logic and ground station interface, integrated the wearable with PX4 and tested the system on the aircraft.</p>
  <dl class="facts">
-<div><dt>My role</dt><dd>Team lead · System design and integration, flight control logic, thermal model fine-tuning and RGB–thermal fusion</dd></div>
+<div><dt>My role</dt><dd>Team lead · System design and integration, flight control and ground station development, thermal model fine-tuning and RGB–thermal fusion</dd></div>
 <div><dt>Evidence</dt><dd>Wearable-controlled X500 flight, PX4 simulation and dual-camera fusion tests</dd></div>
 <div><dt>Records</dt><dd>Jan – Oct 2026 · Development complete</dd></div></dl></div>
 <figure>
@@ -856,23 +841,29 @@
 <p>I used the relative orientation of two inertial sensors, one on the wrist and one on the upper arm, to generate roll and pitch commands. A finger flex sensor controlled the rate of climb or descent.</p>
 <p>I wrote the sensor drivers, designed the packet format and integrity checks, and implemented the ROS 2 logic that converted sensor readings into commands for PX4 Offboard mode.</p>
 <p>I separated command generation from the decision to transmit. In a PX4 simulation, a quick movement interrupted transmission. I verified that pressing the button again restored control.</p></div></section>
+<section class="chapter" id="gcs">
+<div><div class="mono">03 &nbsp;/&nbsp; Ground station</div>
+<h2>From sensor calibration to flight monitoring</h2><div class="prose"><p>I designed and built the ground station interface to guide pilots through wearable sensor calibration and monitor the aircraft. Gesture prompts and calibration progress appear above the camera feed, map and flight data.</p><p>The recording shows preflight calibration. The pilot rotates the right forearm in both directions, then fully extends and curls the fingers. MOVE prompts a change of pose. HOLD asks the pilot to stay still while the system takes a reading.</p></div></div>
+<figure class="movie" style="align-self:center">
+<video id="gcs-film" style="aspect-ratio:712/354" controls muted playsinline preload="metadata" width="712" height="354" poster="hand2fly-gcs.webp" aria-label="Hand2Fly ground station recording · Map hidden" src="hand2fly-gcs.mp4"></video>
+<figcaption><span class="fig">04</span><span>Hand2Fly ground station recording · Map hidden</span><b>14 s · Silent</b></figcaption></figure></section>
 <section class="chapter" id="vision">
 <div>
-<div class="mono">03 &nbsp;/&nbsp; Vision</div>
+<div class="mono">04 &nbsp;/&nbsp; Vision</div>
 <h2>Detecting people with RGB and thermal cameras</h2></div>
 <div class="prose">
 <p>I fine-tuned a YOLO model to detect people in thermal images. Each camera stream had its own detector. I implemented late fusion on the ground computer to combine the RGB and thermal detections.</p>
 <p>A moving person can appear in different positions if the cameras capture at different times. I matched each detection to its source frame, corrected the timing offset and paired frames only when their timestamps were within 75 ms of each other.</p><p>With both cameras connected, I verified that the ground station received detections from each stream for late fusion. The wearable provided flight commands. The detections were for the ground operator only.</p></div></section>
 <section class="chapter" id="hardware">
 <div>
-<div class="mono">04 &nbsp;/&nbsp; Hardware</div>
+<div class="mono">05 &nbsp;/&nbsp; Hardware</div>
 <h2>Testing the data links</h2></div>
 <div class="prose">
 <p>All <strong>61,993 packets</strong> received from the wearable in 620 seconds passed the CRC integrity check. This test covered only packets that arrived.</p>
 <p>In a separate two-minute test with both cameras running, the ground computer received 9.93 RGB frames and 9.15 thermal frames per second.</p></div></section>
 <section class="chapter" id="flight">
 <div>
-<div class="mono">05 &nbsp;/&nbsp; PX4 SITL</div>
+<div class="mono">06 &nbsp;/&nbsp; PX4 SITL</div>
 <h2>Why I checked both speed and altitude</h2></div>
 <div class="prose">
 <p>I compared an abrupt reversal in simulated finger flexion with a smoother S-curve. The S-curve reduced peak vertical speed error, but the largest gap from the reference altitude increased slightly.</p>
@@ -914,12 +905,29 @@
 <div class="mono kicker"><span class="spark"></span> 03 &nbsp;/&nbsp; 03 &nbsp; Computer Vision</div>
  
 <h1>ASEC Vision</h1>
-<p class="intro">I worked on following floor markings and aligning with a landing marker using a downward-facing camera. The challenge was turning a line in an image into a usable distance and heading.</p>
+<p class="intro">We recreated the competition’s grass surface and white markings in Gazebo. I used the downward camera to calculate lateral and heading errors along the line, then estimated the drone’s position from the four corners of an ArUco marker for landing.</p>
  <dl class="facts">
 <div><dt>My role</dt><dd>ASEC BRAVO vision team · Line detection, ArUco pose estimation and marker alignment</dd></div>
 <div><dt>Evidence</dt><dd>ROS 2 implementation and Gazebo camera tests with a kinematic model</dd></div>
 <div><dt>Records</dt><dd>May – Jul 2026 · Team project</dd></div></dl></div>
-<figure class="instrument" data-instrument><svg class="geom" viewBox="0 0 640 420" role="img" aria-label="P marks the image center and F its closest point on the fitted line. The orange segment represents cross-track error." xmlns="http://www.w3.org/2000/svg">
+<figure class="grass"><img width="640" height="480" src="asec-turf.webp" fetchpriority="high" alt="Downward camera view of the grass course at 2 m in Gazebo"><figcaption><span class="fig">03</span><span>Downward camera view of the grass course at 2 m in Gazebo</span></figcaption></figure></div>
+ 
+<section class="chapter">
+<div>
+<div class="mono">01 &nbsp;/&nbsp; Perception</div>
+<h2>Why did the line<br>disappear in low light?</h2></div>
+<div class="prose">
+<p>I started by identifying white pixels within a range of colors and brightness levels. In dim light even the white line fell below that range. Retuning the threshold still missed straight lines in the darkest simulated scene.</p>
+<p>When our team replayed the same Gazebo images, U‑Net found the line in that scene. I used U‑Net to identify line pixels and geometry to recover the centerline and branch directions at intersections. Performance on a physical camera remains an open question.</p></div>
+<figure class="full grass"><div class="linepair"><div><img width="640" height="480" loading="lazy" alt="Gazebo camera input" src="asec-crossing.webp"><span>Gazebo camera input</span></div><div><img width="640" height="480" loading="lazy" alt="U-Net prediction" src="asec-mask.webp"><span>U-Net prediction</span></div></div>
+<figcaption><span class="fig">04</span><span>The same intersection before and after segmentation. White pixels show the predicted line.</span></figcaption></figure></section>
+<section class="chapter">
+<div>
+<div class="mono">02 &nbsp;/&nbsp; Geometry</div>
+<h2>Two measurements<br>from one line</h2></div>
+<div class="prose">
+<p>I weighted pixels near the image center more heavily when fitting the line. The shortest distance from the center to that line gives the lateral offset. Its angle to the image’s vertical axis gives the heading error.</p>
+<p>I distinguished momentary gaps in detection from a sustained loss of the line. Following a stale estimate could send the aircraft in the wrong direction.</p><a class="textlink" href="https://github.com/do-dohan/Asec_Mid_Project/blob/2335b0f5527ecdee79017b7022038e354de74aaa/ros_ws/src/mission_pkg/mission_pkg/line_follow.py">Initial ROS 2 line tracking code <svg class="arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div><div class="full offset14"><figure class="instrument" data-instrument><svg class="geom" viewBox="0 0 640 420" role="img" aria-label="P marks the image center and F its closest point on the fitted line. The orange segment represents cross-track error." xmlns="http://www.w3.org/2000/svg">
  <defs><pattern id="grid" width="35" height="35" x="5" y="0" patternUnits="userSpaceOnUse"><path d="M0 35V0H35" stroke="#fff" opacity=".19" fill="none"/></pattern></defs>
  <path fill="#25282b" d="M0 0h640v420H0z"/><path fill="url(#grid)" d="M0 0h640v420H0z"/>
  <g stroke="#9ca09d" stroke-width="1.8" stroke-dasharray="6 6"><path d="M320 0v420M0 210h640"/></g>
@@ -936,22 +944,7 @@
 <div class="controls"><label>Offset <input type="range" min="-155" max="155" value="115" step="5" data-offset><output>115 px</output></label>
  <label>Tilt <input type="range" min="-42" max="42" value="25" step="1" data-tilt><output>25°</output></label>
  <button type="button" data-reset>Reset</button></div>
- <figcaption><span class="fig">03</span><span>Illustration only. Move the sliders to change the line’s angle θ and the closest point F to the image center P. Values are illustrative.</span></figcaption></figure></div>
- 
-<section class="chapter">
-<div>
-<div class="mono">01 &nbsp;/&nbsp; Perception</div>
-<h2>Why did the line<br>disappear in low light?</h2></div>
-<div class="prose">
-<p>I started by identifying white pixels within a range of colors and brightness levels. In dim light even the white line fell below that range. Retuning the threshold still missed straight lines in the darkest simulated scene.</p>
-<p>When our team replayed the same Gazebo images, U‑Net found the line in that scene. I used U‑Net to identify line pixels and geometry to recover the centerline and branch directions at intersections. Performance on a physical camera remains an open question.</p></div></section>
-<section class="chapter">
-<div>
-<div class="mono">02 &nbsp;/&nbsp; Geometry</div>
-<h2>Two measurements<br>from one line</h2></div>
-<div class="prose">
-<p>I weighted pixels near the image center more heavily when fitting the line. The shortest distance from the center to that line gives the lateral offset. Its angle to the image’s vertical axis gives the heading error.</p>
-<p>I distinguished momentary gaps in detection from a sustained loss of the line. Following a stale estimate could send the aircraft in the wrong direction.</p><a class="textlink" href="https://github.com/do-dohan/Asec_Mid_Project/blob/2335b0f5527ecdee79017b7022038e354de74aaa/ros_ws/src/mission_pkg/mission_pkg/line_follow.py">Initial ROS 2 line tracking code <svg class="arrow" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 19 19 5M6 5h13v13"/></svg></a></div></section>
+ <figcaption><span class="fig">05</span><span>Illustration only. Move the sliders to change the line’s angle θ and the closest point F to the image center P. Values are illustrative.</span></figcaption></figure></div></section>
 <section class="chapter">
 <div>
 <div class="mono">03 &nbsp;/&nbsp; Alignment</div>
@@ -959,12 +952,13 @@
 <div class="prose">
 <p>I estimated the marker’s position relative to the camera from its four corners and used that estimate to center the aircraft. In one test the marker was detected correctly, but the estimated distance was too large.</p>
 <p>The detector assumed a different marker size from the one rendered in the simulator. Matching the two improved the estimate in a stationary, front-facing view. I now check detection and pose error separately.</p></div></section>
-<section class="chapter">
-<div>
-<div class="mono">04 &nbsp;/&nbsp; Validation</div>
-<h2>What one simulated<br>landing showed</h2></div>
-<div class="prose">
-<p>One trial using a Gazebo camera and a kinematic model progressed from alignment to ground contact. Tilted views, repeatability, closed-loop flight-controller tests and physical landings require further validation.</p></div></section>
+<section class="chapter" id="landing">
+<div><div class="mono">04 &nbsp;/&nbsp; Validation</div>
+<h2>Landing after the marker leaves view</h2>
+<div class="prose"><p>I connected the Gazebo camera to a kinematic model of the drone over a randomized grass surface. These measurements come from one simulated landing.</p></div>
+<div class="stages14"><button type="button" aria-pressed="true">Approach</button><button type="button" aria-pressed="false">Align</button><button type="button" aria-pressed="false">Descend</button><button type="button" aria-pressed="false">Contact</button></div><div class="read14 prose" aria-live="polite"><div ><strong>28.9 cm</strong><p>The drone started about 28.9 cm from the center of the landing marker in the horizontal plane.</p></div><div hidden><strong>≈ 0.9 cm</strong><p>I estimated relative position from the four corners of the marker. The last visual estimate before blind descent put the drone about 0.9 cm off center.</p></div><div hidden><strong>18.8 s</strong><p>The marker left the camera view at about 0.62 m above ground. The drone continued down at 2.5 cm/s for 18.8 seconds without visual updates.</p></div><div hidden><strong>0.78 cm</strong><p>The Gazebo contact sensor registered touchdown. The position logged for evaluation put the drone 0.78 cm from the marker center horizontally.</p></div></div>
+<button type="button" class="play14 textlink" data-run="Play stages" data-stop="Pause">Play stages</button></div>
+<figure class="grass" style="align-self:center"><img src="asec-trace.webp" width="940" height="844" loading="lazy" alt="Flight path from above. The blue dot at lower right marks the start, the black cross is the marker center and the teal × marks touchdown."><figcaption><span class="fig">06</span><span>Flight path from above. The blue dot at lower right marks the start, the black cross is the marker center and the teal × marks touchdown.</span></figcaption></figure></section>
 <section class="chapter">
 <div>
 <div class="mono">05 &nbsp;/&nbsp; Team award</div>
